@@ -81,6 +81,25 @@ ${JSON.stringify(schema, null, 1)}
 }
 
 /* ---------- shared schema nodes ---------- */
+/* Gulf Prime Magazine founder profile (10 Dec 2026) — third-party article about Ambreen.
+   Referenced by @id from the Person node; the full node is emitted once per page graph. */
+export const GULF_PRIME_ID = 'https://www.gulfprimemagazine.com/ambreen-qureshi-and-saad-waqas-estate/#article';
+export function gulfPrimeNode() {
+  return {
+    '@type': 'Article',
+    '@id': GULF_PRIME_ID,
+    headline: 'Ambreen Qureshi and Saad Waqas: The Founders Behind Amber Homes Real Estate\u2019s USD 1.5 Billion Success Story',
+    url: 'https://www.gulfprimemagazine.com/ambreen-qureshi-and-saad-waqas-estate/',
+    datePublished: '2026-12-10',
+    dateModified: '2026-12-15',
+    inLanguage: 'en',
+    author: { '@type': 'Person', name: 'Nazma Khan' },
+    publisher: { '@type': 'Organization', name: 'Gulf Prime Magazine', url: 'https://www.gulfprimemagazine.com/' },
+    about: [{ '@id': SITE.personId }, { '@id': SITE.orgId }],
+    mentions: { '@type': 'Person', name: 'Saad Waqas', jobTitle: 'Founder & Managing Partner', url: 'https://saadwaqas.com/' }
+  };
+}
+
 export function personNode() {
   return {
     '@type': 'Person',
@@ -90,7 +109,10 @@ export function personNode() {
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Government College (GC), Lahore' },
     url: SITE.origin + '/',
     image: { '@type': 'ImageObject', '@id': SITE.origin + '/#primaryimage', url: SITE.origin + '/assets/img/ambreen-qureshi.jpg', contentUrl: SITE.origin + '/assets/img/ambreen-qureshi.jpg', width: 1080, height: 1080, caption: 'Ambreen Qureshi — Founder & Managing Director, Amber Homes Real Estate, Dubai', ...IMG_RIGHTS },
-    subjectOf: { '@type': 'VideoObject', name: '\u201cShe Means Business\u201d — RAKBANK feature: Meet Ambreen, Founder of Amber Homes Real Estate', url: 'https://www.instagram.com/reel/Da5C9TzsWJJ/', thumbnailUrl: SITE.origin + '/assets/img/ambreen-qureshi.jpg', uploadDate: '2026-07' },
+    subjectOf: [
+      { '@type': 'VideoObject', name: '\u201cShe Means Business\u201d — RAKBANK feature: Meet Ambreen, Founder of Amber Homes Real Estate', url: 'https://www.instagram.com/reel/Da5C9TzsWJJ/', thumbnailUrl: SITE.origin + '/assets/img/ambreen-qureshi.jpg', uploadDate: '2026-07' },
+      { '@id': GULF_PRIME_ID }
+    ],
     jobTitle: 'Founder & Managing Director',
     description: 'Founder and Managing Director of Amber Homes Real Estate, a RERA-licensed Dubai brokerage she built in 2017. She owns and leads the company — driving sales, developer partnerships and client relationships — and was featured by RAKBANK in its “She Means Business” campaign for female entrepreneurs in the UAE.',
     worksFor: { '@id': SITE.orgId },

@@ -8,7 +8,7 @@ export const SITE = {
   name: 'Ambreen Qureshi',
   title: 'Founder & Managing Director, Amber Homes Real Estate',
   themeColor: '#0D111A',
-  buildDate: '2026-08-03',
+  buildDate: '2026-12-18',
   personId: 'https://ambreenqureshi.com/#person',
   orgId: 'https://www.amberhomes.ae/#organization',
   whatsapp: '971544556731',           // official Amber Homes WhatsApp (amberhomes.ae)
@@ -231,6 +231,7 @@ export const AWARDS = [
 export const MEDIA = [
   {
     id: 'rakbank',
+    feature: true,
     outlet: 'RAKBANK',
     type: 'Official feature — video',
     title: '\u201cShe Means Business\u201d — Ambreen, Founder of Amber Homes Real Estate',
@@ -238,6 +239,20 @@ export const MEDIA = [
     desc: 'RAKBANK\u2019s official feature: \u201cMeet Ambreen, Founder of Amber Homes Real Estate\u201d — her journey of ambition and resilience in building a growing business, published on RAKBANK\u2019s Instagram as part of the #SheMeansBusiness campaign (English and Arabic).',
     href: 'https://www.instagram.com/reel/Da5C9TzsWJJ/',
     note: 'Official RAKBANK Instagram (@rakbank)'
+  },
+  {
+    id: 'gulf-prime',
+    feature: true,
+    outlet: 'Gulf Prime Magazine',
+    type: 'Magazine profile',
+    title: 'Ambreen Qureshi and Saad Waqas: The Founders Behind Amber Homes Real Estate\u2019s USD 1.5 Billion Success Story',
+    date: '10 Dec 2026',
+    isoDate: '2026-12-10',
+    isoModified: '2026-12-15',
+    author: 'Nazma Khan',
+    desc: 'A founder profile of Ambreen Qureshi, Founder & Managing Director, and Saad Waqas, Founder & Managing Partner — her career in Dubai real estate since 2011, the founding of Amber Homes Real Estate in 2017, the four-year Platinum Agency record with Meraas, Nakheel & Dubai Holding, and the company\u2019s reported cumulative sales of over USD 1.5 billion.',
+    href: 'https://www.gulfprimemagazine.com/ambreen-qureshi-and-saad-waqas-estate/',
+    note: 'Independent magazine profile — figures are company-reported'
   },
   {
     outlet: 'Khaleej Times',
@@ -491,7 +506,8 @@ export const EVIDENCE = [
     links: [
       { label: 'AmberHomes.ae — About / leadership', href: 'https://www.amberhomes.ae/about-us' },
       { label: 'RAKBANK official reel — “Meet Ambreen, Founder of Amber Homes Real Estate”', href: 'https://www.instagram.com/reel/Da5C9TzsWJJ/' },
-      { label: 'Business Wire, Dec 2025', href: 'https://www.businesswire.com/news/home/20251204865132/en/Dubais-Luxury-Real-Estate-Boom-Places-Amber-Homes-Real-Estate-at-the-Center-of-Global-High-Net-Worth-Investment-Momentum' }
+      { label: 'Business Wire, Dec 2025', href: 'https://www.businesswire.com/news/home/20251204865132/en/Dubais-Luxury-Real-Estate-Boom-Places-Amber-Homes-Real-Estate-at-the-Center-of-Global-High-Net-Worth-Investment-Momentum' },
+      { label: 'Gulf Prime Magazine profile, 10 Dec 2026', href: 'https://www.gulfprimemagazine.com/ambreen-qureshi-and-saad-waqas-estate/' }
     ]
   },
   {
@@ -582,6 +598,7 @@ export const KNOWN_FOR = {
 /* ---------------- change log (published on /evidence) ---------------- */
 
 export const CHANGELOG = [
+  { date: '18 December 2026', text: 'Gulf Prime Magazine profile of Ambreen Qureshi and Saad Waqas (published 10 December 2026) added to the media record and cited as a further source for her role as Founder and Managing Director. Third-party coverage is recorded here as coverage; it does not change any fact in this register.' },
   { date: '3 August 2026', text: 'Career start year reviewed against the public Property Finder broker profile, which records 2012. The company confirms 2011 as correct; the external profile has been flagged for correction so every source agrees.' },
   { date: '3 August 2026', text: 'Awards page reframed to state Ambreen’s leadership role explicitly and to point to Amber Homes Real Estate as the canonical owner of the company award record, rather than reproducing the corporate wording.' },
   { date: '3 August 2026', text: 'Verification dates added to every row of this register, and this change log published.' },
@@ -632,7 +649,10 @@ export const TIMELINE = [
     source: { label: 'Award photograph & wording', href: '/awards#recognition-2026' } },
   { year: '2026', title: 'RAKBANK “She Means Business” feature',
     text: 'RAKBANK features Ambreen in its campaign for women entrepreneurs in the UAE: “Meet Ambreen, Founder of Amber Homes Real Estate.”',
-    source: { label: 'Official RAKBANK reel', href: 'https://www.instagram.com/reel/Da5C9TzsWJJ/' } }
+    source: { label: 'Official RAKBANK reel', href: 'https://www.instagram.com/reel/Da5C9TzsWJJ/' } },
+  { year: '2026', title: 'Profiled by Gulf Prime Magazine',
+    text: 'Gulf Prime Magazine publishes a founder profile of Ambreen Qureshi and Saad Waqas and the company they built — Amber Homes Real Estate.',
+    source: { label: 'Gulf Prime Magazine, 10 Dec 2026', href: 'https://www.gulfprimemagazine.com/ambreen-qureshi-and-saad-waqas-estate/' } }
 ];
 
 /* ---------------- press kit (/press-kit) ---------------- */
